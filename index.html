@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NAYVORA</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#000;
+color:#fff;
+}
+
+header{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(135deg,#000,#111,#1b1b1b);
+}
+
+.logo{
+font-size:4rem;
+font-weight:900;
+letter-spacing:5px;
+}
+
+.slogan{
+margin-top:20px;
+font-size:1.2rem;
+color:#cfcfcf;
+max-width:700px;
+}
+
+.btn{
+display:inline-block;
+margin-top:35px;
+padding:15px 35px;
+background:#fff;
+color:#000;
+text-decoration:none;
+font-weight:bold;
+border-radius:40px;
+}
+
+section{
+padding:90px 10%;
+}
+
+.titulo{
+text-align:center;
+font-size:2.5rem;
+margin-bottom:60px;
+}
+
+.productos{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.card{
+background:#111;
+border:1px solid #222;
+border-radius:20px;
+overflow:hidden;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.info{
+padding:25px;
+}
+
+.info h3{
+margin-bottom:15px;
+}
+
+.info p{
+color:#bdbdbd;
+line-height:1.6;
+}
+
+.comprar{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+background:#fff;
+color:#000;
+text-decoration:none;
+font-weight:bold;
+border-radius:30px;
+}
+
+.sobre{
+text-align:center;
+max-width:800px;
+margin:auto;
+color:#d4d4d4;
+line-height:1.8;
+}
+
+footer{
+padding:30px;
+text-align:center;
+border-top:1px solid #222;
+background:#050505;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">NAYVORA</div>
+
+<p class="slogan">
+Aprende, crece y descubre nuevas oportunidades con recursos digitales cuidadosamente seleccionados.
+</p>
+
+<a href="#productos" class="btn">
+Explorar Productos
+</a>
+
+</header>
+
+<section id="productos">
+
+<h2 class="titulo">
+Productos Destacados
+</h2>
+
+<div class="productos">
+
+<div class="card">
+
+<img src="https://via.placeholder.com/600x400">
+
+<div class="info">
+
+<h3>Nombre del Curso o Libro</h3>
+
+<p>
+Descripción breve del producto.
+</p>
+
+<a href="PEGA_AQUI_TU_LINK_DE_AFILIADA"
+target="_blank"
+class="comprar">
+Ver Oferta
+</a>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://via.placeholder.com/600x400">
+
+<div class="info">
+
+<h3>Segundo Producto</h3>
+
+<p>
+Descripción del producto.
+</p>
+
+<a href="PEGA_AQUI_TU_LINK_DE_AFILIADA"
+target="_blank"
+class="comprar">
+Ver Oferta
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">
+Sobre Nayvora
+</h2>
+
+<p class="sobre">
+En Nayvora compartimos recursos digitales, cursos, libros y herramientas diseñadas para impulsar el aprendizaje, el crecimiento personal y el desarrollo de nuevas habilidades en la era digital.
+</p>
+
+</section>
+
+<footer>
+
+© 2026 NAYVORA - Todos los derechos reservados.
+
+</footer>
+
+</body>
+</html>
